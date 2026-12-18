@@ -64,5 +64,121 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Isabl is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- http://isabl.io
+Isabl is a healthcare technology company focused on oncology diagnostics, offering a comprehensive molecular testing platform that empowers clinicians with detailed genomic insights to guide personalized cancer treatment decisions. The service integrates advanced sequencing, data analysis, and reporting tools to streamline the diagnostic workflow for patients and providers.
+
+**Areas:** Company · Oncology · Diagnostics · Genomics · Healthcare
+
+## Isabl on APIs.io
+
+Everything profiled for Isabl is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/isabl/](https://apis.io/providers/isabl/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Isabl API](https://apis.io/apis/isabl/isabl-api-2/) — API for Isabl platform providing access to oncology diagnostic data and metadata.
+- [Isabl API](https://apis.io/apis/isabl/isabl-api/) — Isabl API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-17); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [GetIndexMdResponse](https://apis.io/schemas/isabl/isabl-get-index-md-response/)
+- [PostApiV1IndividualsRequest](https://apis.io/schemas/isabl/isabl-post-api-v1-individuals-request/)
+- [PostApiV1RestAuthLoginRequest](https://apis.io/schemas/isabl/isabl-post-api-v1-rest-auth-login-request/)
+- [PostRequest](https://apis.io/schemas/isabl/isabl-post-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Isabl Context](https://apis.io/jsonld/isabl/isabl-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Isabl API Rules](https://apis.io/rules/isabl/isabl-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Isabl Domain Security](https://apis.io/security/isabl/isabl-domain-security/)
+- [Isabl Vulnerability Disclosure](https://apis.io/security/isabl/isabl-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](http://isabl.io)
+- [Documentation](https://docs.isabl.io/)
+- [Getting started](https://docs.isabl.io/quick-start)
+- [Security](https://www.isabl.io/security)
+- [Terms of service](https://www.isabl.io/tos-policy)
+- [Privacy policy](https://www.isabl.io/privacy-policy)
+- [GitHub](https://github.com/asd1289)
+
+## API Evangelist rating
+
+**Kin Score 41.1** — developing · rubric 0.40.0 · scored 2026-12-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 55.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 17.0 |
+
+**Agent readiness 22.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 19.5** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/isabl/](https://apis.io/providers/isabl/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Isabl: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/isabl/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
